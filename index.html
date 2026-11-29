@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Half Adder Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="tag">DIGITAL LOGIC SIMULATOR</div>
+            <h1>Half <span>Adder</span></h1>
+            <p>Explore binary addition through an interactive Half Adder simulator.</p>
+        </header>
+
+        <main>
+
+            <!-- INPUT SECTION -->
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Input Configuration</h2>
+                    
+                </div>
+
+                <div class="input-grid">
+
+                    <div class="input-card">
+                        <label for="a">Input A</label>
+                        <select id="a">
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                        </select>
+                    </div>
+
+                    <div class="input-card">
+                        <label for="b">Input B</label>
+                        <select id="b">
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                        </select>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- OUTPUT SECTION -->
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Output Results</h2>
+                    
+                </div>
+
+                <div class="output-grid">
+
+                    <div class="output-card sum-card">
+                        <span>SUM</span>
+                        <div id="sum">0</div>
+                        <small>A XOR B</small>
+                    </div>
+
+                    <div class="output-card carry-card">
+                        <span>CARRY</span>
+                        <div id="carry">0</div>
+                        <small>A AND B</small>
+                    </div>
+
+                </div>
+
+                <button class="reset-btn" onclick="resetInputs()">
+                    ↻ Reset Inputs
+                </button>
+            </section>
+
+            <!-- TRUTH TABLE -->
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Truth Table</h2>
+                   
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>A</th>
+                                <th>B</th>
+                                <th>Sum</th>
+                                <th>Carry</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="truthTable">
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

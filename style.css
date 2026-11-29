@@ -1,0 +1,273 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: #051F20;
+    color: #DAF1DE;
+    min-height: 100vh;
+    padding: 35px 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.tag {
+    display: inline-block;
+    background: #163832;
+    color: #8EB69B;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+header h1 {
+    font-size: 55px;
+    font-weight: 800;
+    color: #DAF1DE;
+}
+
+header h1 span {
+    color: #8EB69B;
+}
+
+header p {
+    color: #8EB69B;
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+/* SECTIONS */
+
+.section {
+    background: #0B2B26;
+    border: 1px solid #235347;
+    padding: 28px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 23px;
+    color: #DAF1DE;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: #8EB69B;
+}
+
+/* INPUT CARDS */
+
+.input-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.input-card {
+    background: #163832;
+    border: 1px solid #235347;
+    padding: 22px;
+    border-radius: 15px;
+}
+
+.input-card label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #DAF1DE;
+}
+
+.input-card select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #8EB69B;
+    border-radius: 10px;
+    background: #051F20;
+    color: #DAF1DE;
+    font-size: 18px;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+}
+
+/* OUTPUT CARDS */
+
+.output-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.output-card {
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #235347;
+}
+
+.sum-card {
+    background: #163832;
+}
+
+.carry-card {
+    background: #235347;
+}
+
+.output-card span {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.output-card div {
+    font-size: 55px;
+    font-weight: 800;
+    margin: 8px 0;
+    color: #DAF1DE;
+}
+
+.output-card small {
+    color: #DAF1DE;
+    font-size: 13px;
+}
+
+/* RESET BUTTON */
+
+.reset-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 13px 30px;
+    background: #8EB69B;
+    color: #051F20;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #DAF1DE;
+    transform: translateY(-2px);
+}
+
+/* TRUTH TABLE */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background: #235347;
+    color: #DAF1DE;
+    padding: 16px;
+    font-size: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #235347;
+    color: #DAF1DE;
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #163832;
+}
+
+tbody tr.selected {
+    background: #235347;
+    outline: 2px solid #8EB69B;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #8EB69B;
+}
+
+footer p {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+footer span {
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .input-grid,
+    .output-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    th, td {
+        padding: 12px 8px;
+    }
+}
